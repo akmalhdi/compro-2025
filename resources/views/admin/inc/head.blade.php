@@ -1,31 +1,60 @@
 <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="../assets/img/favicon/favicon.ico" />
+<link rel="icon" type="image/x-icon" href="../assets/img/favicon/favicon.ico" />
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap"
-      rel="stylesheet"
-    />
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+    href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap"
+    rel="stylesheet" />
 
-    <!-- Icons. Uncomment required icon fonts -->
-    <link rel="stylesheet" href="{{asset('adm/assets/vendor/fonts/boxicons.css')}}" />
+<!-- Icons. Uncomment required icon fonts -->
+<link rel="stylesheet" href="{{ asset('adm/assets/vendor/fonts/boxicons.css') }}" />
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 
-    <!-- Core CSS -->
-    <link rel="stylesheet" href="{{asset('adm/assets/vendor/css/core.css')}}" class="template-customizer-core-css" />
-    <link rel="stylesheet" href="{{asset('adm/assets/vendor/css/theme-default.css')}}" class="template-customizer-theme-css" />
-    <link rel="stylesheet" href="{{asset('adm/assets/css/demo.css')}}" />
+<!-- Core CSS -->
+<link rel="stylesheet" href="{{ asset('adm/assets/vendor/css/core.css') }}" class="template-customizer-core-css" />
+<link rel="stylesheet" href="{{ asset('adm/assets/vendor/css/theme-default.css') }}"
+    class="template-customizer-theme-css" />
+<link rel="stylesheet" href="{{ asset('adm/assets/css/demo.css') }}" />
 
-    <!-- Vendors CSS -->
-    <link rel="stylesheet" href="{{asset('adm/assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.css')}}" />
+<!-- Vendors CSS -->
+<link rel="stylesheet" href="{{ asset('adm/assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.css') }}" />
+<link href="{{ asset('adm/assets/vendor/bootstrap/css/bootstrap.min.cs') }}s" rel="stylesheet">
+<link href="{{ asset('adm/assets/vendor/bootstrap-icons/bootstrap-icons.css') }}" rel="stylesheet">
+<link href="{{ asset('adm/assets/vendor/boxicons/css/boxicons.min.css') }}" rel="stylesheet">
+<link href="{{ asset('adm/assets/vendor/quill/quill.snow.css') }}" rel="stylesheet">
+<link href="{{ asset('adm/assets/vendor/quill/quill.bubble.css') }}" rel="stylesheet">
+<link href="{{ asset('adm/assets/vendor/remixicon/remixicon.css') }}" rel="stylesheet">
+<link href="{{ asset('adm/assets/vendor/simple-datatables/style.css') }}" rel="stylesheet">
 
-    <!-- Page CSS -->
-    <!-- Page -->
-    <link rel="stylesheet" href="{{asset('adm/assets/vendor/css/pages/page-auth.css')}}" />
-    <!-- Helpers -->
-    <script src="{{asset('adm/assets/vendor/js/helpers.js')}}"></script>
 
-    <!--! Template customizer & Theme config files MUST be included after core stylesheets and helpers.js in the <head> section -->
-    <!--? Config:  Mandatory theme config file contain global vars & default theme options, Set your preferred theme option in this file.  -->
-    <script src="{{asset('adm/assets/js/config.js')}}"></script>
+<!-- Page CSS -->
+<!-- Page -->
+<link rel="stylesheet" href="{{ asset('adm/assets/vendor/css/pages/page-auth.css') }}" />
+<!-- Helpers -->
+<script src="{{ asset('adm/assets/vendor/js/helpers.js') }}"></script>
+
+<!--! Template customizer & Theme config files MUST be included after core stylesheets and helpers.js in the <head> section -->
+<!--? Config:  Mandatory theme config file contain global vars & default theme options, Set your preferred theme option in this file.  -->
+<script src="{{ asset('adm/assets/js/config.js') }}"></script>
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-tagsinput/0.8.0/bootstrap-tagsinput.css" integrity="sha512-xmGTNt20S0t62wHLmQec2DauG9T+owP9e6VU8GigI0anN7OXLip9i7IwEhelasml2osdxX71XcYm6BQunTQeQg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<style>
+    .bootstrap-tagsinput {
+        width: 100%;
+        min-height: 45px;
+        padding-top: 11px;
+        border: 1px solid #ced4da;
+        border-radius: 0.25rem;
+    }
+
+    .label-info {
+        padding: 5px;
+        background-color: rgb(60, 123, 145);
+        border-radius: 0.25rem;
+    }
+</style>

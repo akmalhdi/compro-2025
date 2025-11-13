@@ -1,5 +1,5 @@
 @extends('admin.app')
-@section('title', 'Add Data')
+@section('title', 'Add Data Home')
 @section('content')
     @if($errors->any())
         @foreach ($errors->all() as $error)

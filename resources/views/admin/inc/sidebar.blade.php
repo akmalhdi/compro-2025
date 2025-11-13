@@ -1,8 +1,8 @@
 <aside id="layout-menu" class="layout-menu menu-vertical menu bg-menu-theme">
-            <div class="app-brand demo">
-                <a href="{{route('app')}}" class="app-brand-link">
-                    <span class="app-brand-logo demo">
-                        {{-- <svg
+    <div class="app-brand demo">
+        <a href="{{ route('app') }}" class="app-brand-link">
+            <span class="app-brand-logo demo">
+                {{-- <svg
                         width="25"
                         viewBox="0 0 25 42"
                         version="1.1"
@@ -55,64 +55,64 @@
                                 </g>
                             </g>
                         </svg> --}}
-                    </span>
-                    <span class="app-brand-text demo menu-text fw-bolder ms-2">Admin</span>
-                </a>
+            </span>
+            <span class="app-brand-text demo menu-text fw-bolder ms-2">Admin</span>
+        </a>
 
-                <a href="javascript:void(0);" class="layout-menu-toggle menu-link text-large ms-auto d-block d-xl-none">
-                    <i class="bx bx-chevron-left bx-sm align-middle"></i>
-                </a>
-            </div>
+        <a href="javascript:void(0);" class="layout-menu-toggle menu-link text-large ms-auto d-block d-xl-none">
+            <i class="bx bx-chevron-left bx-sm align-middle"></i>
+        </a>
+    </div>
 
-            <div class="menu-inner-shadow"></div>
+    <div class="menu-inner-shadow"></div>
 
-            <ul class="menu-inner py-1">
-                <!-- Dashboard -->
-                <li class="menu-item active">
-                    <a href="{{route('app')}}" class="menu-link">
-                        <i class="menu-icon tf-icons bx bx-home-circle"></i>
-                        <div data-i18n="Analytics">Dashboard</div>
+    <ul class="menu-inner py-1">
+        <!-- Dashboard -->
+        <li class="menu-item active">
+            <a href="{{ route('app') }}" class="menu-link">
+                <i class="menu-icon tf-icons bx bx-home-circle"></i>
+                <div data-i18n="Analytics">Dashboard</div>
+            </a>
+        </li>
+
+        <!-- Layouts -->
+        <li class="menu-item">
+            <a href="javascript:void(0);" class="menu-link menu-toggle">
+                <i class="menu-icon tf-icons bx bx-layout"></i>
+                <div data-i18n="Layouts">Layouts</div>
+            </a>
+
+            <ul class="menu-sub">
+                <li class="menu-item">
+                    <a href="{{ route('home-admin.index') }}" class="menu-link">
+                        <div data-i18n="Without menu">Home menu</div>
                     </a>
                 </li>
 
-                <!-- Layouts -->
                 <li class="menu-item">
-                    <a href="javascript:void(0);" class="menu-link menu-toggle">
-                        <i class="menu-icon tf-icons bx bx-layout"></i>
-                        <div data-i18n="Layouts">Layouts</div>
+                    <a href="{{ route('about-admin.index') }}" class="menu-link">
+                        <div data-i18n="Without navbar">About Menu</div>
                     </a>
+                </li>
 
-                    <ul class="menu-sub">
-                        <li class="menu-item">
-                            <a href="{{route('home-admin.index')}}" class="menu-link">
-                                <div data-i18n="Without menu">Without menu</div>
-                            </a>
-                        </li>
+                <li class="menu-item">
+                    <a href="{{ route('instructor.index') }}" class="menu-link">
+                        <div data-i18n="Container">Instructor Menu</div>
+                    </a>
+                </li>
 
-                        <li class="menu-item">
-                            <a href="layouts-without-navbar.html" class="menu-link">
-                                <div data-i18n="Without navbar">Without navbar</div>
-                            </a>
-                        </li>
+                <li class="menu-item">
+                    <a href="{{route('category.index')}}" class="menu-link">
+                        <div data-i18n="Fluid">Category Menu</div>
+                    </a>
+                </li>
 
-                        <li class="menu-item">
-                            <a href="layouts-container.html" class="menu-link">
-                                <div data-i18n="Container">Container</div>
-                            </a>
-                        </li>
-
-                        <li class="menu-item">
-                            <a href="layouts-fluid.html" class="menu-link">
-                                <div data-i18n="Fluid">Fluid</div>
-                            </a>
-                        </li>
-
-                        <li class="menu-item">
-                            <a href="layouts-blank.html" class="menu-link">
-                                <div data-i18n="Blank">Blank</div>
-                            </a>
-                        </li>
-                    </ul>
+                <li class="menu-item">
+                    <a href="layouts-blank.html" class="menu-link">
+                        <div data-i18n="Blank">Blank</div>
+                    </a>
                 </li>
             </ul>
+        </li>
+    </ul>
 </aside>

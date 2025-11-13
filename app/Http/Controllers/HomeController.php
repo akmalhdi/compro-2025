@@ -4,6 +4,8 @@ namespace App\Http\Controllers;
 
 use App\Models\Home;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\File;
+use Illuminate\Support\Facades\Storage;
 
 class HomeController extends Controller
 {
@@ -12,7 +14,7 @@ class HomeController extends Controller
      */
     public function index()
     {
-        $homes = Home::orderBy('id', 'desc');
+        $homes = Home::orderBy('id', 'desc')->get();
         return view('admin.home.index', compact('homes'));
     }
 
@@ -68,7 +70,8 @@ class HomeController extends Controller
      */
     public function edit(string $id)
     {
-        //
+        $edit = Home::find($id);
+        return view('admin.home.edit', compact('edit'));
     }
 
     /**
@@ -76,7 +79,37 @@ class HomeController extends Controller
      */
     public function update(Request $request, string $id)
     {
-        //
+        try {
+            $home = Home::find($id);
+            $data = $request->validate([
+            'image' => 'nullable|image',
+            'subtitle' => 'required|string',
+            'title' => 'required|string',
+            'description' => 'required|string',
+        ]);
+
+            if($request->hasFile('image')){
+                // fungsi delete foto jika ada foto
+                if($home->image && Storage::disk('public')->exists($home->image)){
+                    Storage::disk('public')->delete($home->image);
+                }
+                // upload foto baru
+                $file = $request->file('image');
+                $filename = time() . '_' . $file->getClientOriginalName();
+                $path = $file->storeAs('uploads/home', $filename, 'public');
+                $data['image'] = $path;
+            }else{
+                // jika tidak perlu diganti fotonya
+                $data['image'] = $home->image;
+            }
+
+            $home->update($data);
+            return redirect()->to('home-admin');
+
+        } catch (\Exception $th) {
+            return back()->withErrors(['errors'=>'Terjadi Kesalahan' . $th->getMessage()]);
+        }
+
     }
 
     /**
@@ -84,6 +117,18 @@ class HomeController extends Controller
      */
     public function destroy(string $id)
     {
-        //
+        $data = Home::find($id);
+        if (!$data) {
+            return redirect()->to('home-admin')->with('error', 'Data tidak ditemukan');
+        }
+
+        // Hapus file gambar jika ada
+        if ($data->image && File::exists(public_path('storage/' . $data->image))) {
+            File::delete(public_path('storage/' . $data->image));
+        }
+
+        $data->delete();
+
+        return redirect()->to('home-admin');
     }
 }
